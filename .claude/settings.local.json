@@ -38,7 +38,12 @@
       "Bash(npx:*)",
       "/permisions",
       "Bash(npm create:*)",
-      "Bash(npm run:*)"
+      "Bash(npm run:*)",
+      "WebFetch(domain:ai.google.dev)",
+      "WebSearch",
+      "WebFetch(domain:www.aifreeapi.com)",
+      "WebFetch(domain:tokenmix.ai)",
+      "WebFetch(domain:help.apiyi.com)"
     ],
     "deny": [
       "Bash(sudo:*)",
